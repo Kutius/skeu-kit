@@ -1,4 +1,4 @@
-# skeu
+# skeu-kit
 
 A small collection of skeuomorphic (tactile) UI components. The goal of this repository is to build and showcase UI elements that feel physical through lighting, material, depth, and interaction.
 
